@@ -1,0 +1,28 @@
+Algoritmo Menu de Comida
+Definir num1,num2,num3,num4 resultado Como Real
+Definir opion Como Entero
+Mientras opcion <> 5 Hacer
+Esribir " Menu de comida"
+Esribir " 1.Desayuno Chapin 35"
+Esribir " 2.Almuerzo Ejecutivo 50"
+Esribir " 3.Almuerzo Simple 40"
+Esribir " 4.Cena Ligera 35"
+Esribir " Selecciona Una Opcion"
+Leer Opcion
+Segun Opcion Hacer
+Esribir " Ingrese el primer numero"
+Leer num1
+Si num1
+Esribir " Ingrese el segundo numero"
+Leer num2
+Si num2
+Esribir " Ingrese el tercer numero"
+Leer num3
+Si num3
+Esribir " Ingrese el cuarto numero"
+Leer num4
+Si num4 Entonces
+Escribir corte de precios
+Total de cuenta
+Gracias por su compra su total es
+Fin Algoritmo
